@@ -34,7 +34,7 @@ Each tier is an intensive **30-hour hands-on module** that can be taken independ
 | ----- | ----- | ----- | ----- | ----- | 
 | **Tier 1** | **Programmatic Spatial Foundations** | 30 Hours | `Python`, `NumPy`, `Pandas`, `Shapely`, `Fiona`, `Folium`, `Pyproj`, `GeoPandas`, `Cartopy`, `Rasterio, Geopy, ` | [View Tier 1 ToC](./curriculum/tier_1_programmatic_spatial_foundations.md) | 
 | **Tier 2** | **Desktop & Spatial Engine Control** | 30 Hours | `QGIS`, `Python OOP`, `PyQGIS`, `GDAL/OGR`, `PostGIS / Spatial SQL`, `Leafmap`, `samgeo` | [View Tier 2 ToC](./curriculum/tier_2_desktop_and_spatial_engine_control.md) | 
-| **Tier 3** | **Cloud-Native Spatial Engineering & Spatial AI** | 30 Hours | `STAC`, `GeoParquet`, `COGs / TiTiler`, `Xarray / Dask`, `GeoDjango`, `Google Earth Engine`, `Agentic Coding / Spatial RAG` | [View Tier 3 ToC](./curriculum/tier_3_cloud_native_spatial_engineering_and_spatial_ai.md) | 
+| **Tier 3** | **Cloud-Native Spatial Engineering & Spatial AI** | 30 Hours | `STAC`, `GeoParquet`, `COGs / TiTiler`, `Xarray / Dask`, `GeoDjango`, `Google Earth Engine`, `Agentic Coding / Spatial RAG` | [View Tier 3 ToC](./curriculum/tier_3_cloud_native_spatial_data_and_spatial_ai.md) | 
 
 ## Program Highlights & Career Outcomes
 
